@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "npm run build:widget && next build",
-    "build:widget": "vite build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && npm run build:widget && next build",
+    "build:widget": "node init && vite build",
+    "start": "node init && next start",
     "webflow:share": "webflow library share",
     "webflow:bundle": "webflow library bundle --public-path /",
     "lint": "eslint"
